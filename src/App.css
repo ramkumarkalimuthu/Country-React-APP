@@ -1,0 +1,29 @@
+@import url('https://fonts.googleapis.com/css2?family=Nunito+Sans:ital,opsz,wght@0,6..12,200..1000;1,6..12,200..1000&display=swap');
+*{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body{
+    background-color: #fcfcfc;
+    font-family: 'Nunito Sans', sans-serif;
+    font-size:16px;
+    font-weight: 400;
+}
+
+:root{
+--Dark-mode-elements: #2b3945;
+--Dark-mode-background: #202c37;
+--Light-mode-text: #111517;
+--Light-mode-input: #808080;
+--Light-Mode-Background: #fcfcfc;
+    
+}
+
+.container{
+    font-family: 'Nunito Sans', sans-serif;
+    width: 100%;
+    max-width: 1400px;
+    margin: 0 auto;
+}
