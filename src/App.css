@@ -6,7 +6,7 @@
 }
 
 body{
-    background-color: #fcfcfc;
+    background-color: var(--Light-Mode-Background);
     font-family: 'Nunito Sans', sans-serif;
     font-size:16px;
     font-weight: 400;
@@ -15,9 +15,11 @@ body{
 :root{
 --Dark-mode-elements: #2b3945;
 --Dark-mode-background: #202c37;
+--Dark-mode-text:#ffffff;
 --Light-mode-text: #111517;
 --Light-mode-input: #808080;
 --Light-Mode-Background: #fcfcfc;
+--Light-mode-elements: #ffffff;
     
 }
 
@@ -26,4 +28,17 @@ body{
     width: 100%;
     max-width: 1400px;
     margin: 0 auto;
+}
+
+.app .light {
+    background-color: var(--Light-Mode-Background);
+    color: var(--Light-mode-text);
+    
+}
+
+.app .dark
+{
+     background-color: var(--Dark-Mode-Background);
+    color: var(--Light-mode-text);
+    
 }

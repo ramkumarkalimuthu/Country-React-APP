@@ -1,4 +1,6 @@
 import Navbar from './compontents/Navbar'
+import Header from './compontents/Header'
+import Cards from './compontents/Cards'
 
 import './App.css'
 
@@ -11,6 +13,10 @@ function App() {
 
 
     <Navbar />
+
+    <Header/>
+    <Cards/>
+
      
     </div>
   )
