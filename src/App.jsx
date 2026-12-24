@@ -5,19 +5,19 @@ import Cards from './compontents/Cards'
 import './App.css'
 
 function App() {
-  
+
 
   return (
     <div className="app">
 
 
 
-    <Navbar />
+      <Navbar />
 
-    <Header/>
-    <Cards/>
+      <Header />
+      <Cards />
 
-     
+
     </div>
   )
 }
